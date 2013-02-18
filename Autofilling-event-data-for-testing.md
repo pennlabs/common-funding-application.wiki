@@ -13,8 +13,7 @@ function populate() {
   $("#questionadvisoremail").val("kyleh@seas.upenn.edu");
   $("#questionadvisorphone").val("3013054038");
   $("#questionorganizations").val("The Philomathean Society, SCUE");
-  $(".commonfreeresponsequestion").val("My thoughtful response to this question\
-");
+  $(".commonfreeresponsequestion").val("My thoughtful response to this question");
 
   var revTable = $($('table.table')[0]);
   var expTable = $($('table.table')[1]);
@@ -38,12 +37,9 @@ function populate() {
   expTable.find("tr input[name='item_price_per_unit']")[1].value = "5";
   expTable.find("tr input[name='item_price_per_unit']")[2].value = "12";
 
-  expTable.find("tr input[name='item_funding_already_received']")[0].value = "0\
-";
-  expTable.find("tr input[name='item_funding_already_received']")[1].value = "1\
-5";
-  expTable.find("tr input[name='item_funding_already_received']")[2].value = "0\
-";
+  expTable.find("tr input[name='item_funding_already_received']")[0].value = "0";
+  expTable.find("tr input[name='item_funding_already_received']")[1].value = "15";
+  expTable.find("tr input[name='item_funding_already_received']")[2].value = "0";
 
   // Do the updates                                                             
   calculateAmount();
