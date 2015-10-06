@@ -1,3 +1,15 @@
+# For New Funders
+
+Looking to add your new funding group to the Common Funding Application? Great!
+
+1. Talk to UA Budget Committee if you haven't already, they will guide you through the process.
+2. Create a CFA account through the [signup page](https://penncfa.com/accounts/register/) with your funding group's desired username and email address.
+3. Write up a mission statement for your funding committee.
+4. Decide on eligibility questions to apply for funding and what whether there will be additional free-response questions required for people applying for funding from your group.
+5. Please send all of the information above to UA Budget Committee and they will ensure the information is complete and correct, then pass it onto Penn Labs to implement the changes.
+6. Test your funding account once the changes have been made and report any problems ASAP. You should be all set!
+
+# For Penn Labs
 ## Creating funding group
 
 1. Ask funding group to create a normal CFA account and request username for account
